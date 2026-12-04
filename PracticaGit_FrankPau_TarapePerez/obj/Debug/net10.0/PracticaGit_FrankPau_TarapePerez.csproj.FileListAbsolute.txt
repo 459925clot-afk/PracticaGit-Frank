@@ -1,0 +1,15 @@
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\bin\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.exe
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\bin\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.deps.json
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\bin\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.runtimeconfig.json
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\bin\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.dll
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\bin\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.pdb
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.AssemblyInfoInputs.cache
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.AssemblyInfo.cs
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.csproj.CoreCompileInputs.cache
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.dll
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\refint\PracticaGit_FrankPau_TarapePerez.dll
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.pdb
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\PracticaGit_FrankPau_TarapePerez.genruntimeconfig.cache
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\ref\PracticaGit_FrankPau_TarapePerez.dll
+C:\Users\frank\source\repos\PerPracticar\PracticaGit_FrankPau_TarapePerez\PracticaGit_FrankPau_TarapePerez\obj\Debug\net10.0\Practica.24EA34AB.Up2Date

@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            Persona persona = new Persona("Frank Tarape");
+            Persona persona = new Persona("Frank Tarape",20);
             Salutador salutador = new Salutador();
             salutador.Saluda(persona);
         }
